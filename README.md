@@ -28,8 +28,6 @@ It provides a centralized platform for authentic reviews and ratings, helping us
 
 ## ⚡ Deployment
 The project is deployed using **Firebase Hosting**.  
-You can access it here 👉 [Live Demo](https://d-solar-system-244f6.web.app/)
-
 ---
 
 ## 🔮 Future Scope
